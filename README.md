@@ -20,7 +20,7 @@ developer experience and getting hard technical problems solved.
 
 ## Project Experience
 
-### One-Stop BI Analytics Platform `2022.09 – 2026.08`
+### One-Stop BI Analytics Platform
 
 An enterprise data analytics platform that unifies data integration, ETL and BI visualization.
 
@@ -31,7 +31,7 @@ An enterprise data analytics platform that unifies data integration, ETL and BI 
 
 **Outcome:** filled the BI gap of a low-code platform and helped win bids with several large enterprise customers.
 
-### Low-Code Platform `2025.01 – 2026.08`
+### Low-Code Platform
 
 A BPMN-based low-code platform with DSL-driven form, process and page modeling, JS scripting and AI integration.
 
@@ -42,14 +42,14 @@ A BPMN-based low-code platform with DSL-driven form, process and page modeling, 
 
 **Outcome:** modernized the platform's core stack and made its AI module ready for competitive bidding.
 
-### Cloud Office Suite `2018.10 – 2022.08`
+### Cloud Office Suite
 
 An office suite with attendance & leave, online exams, HR, CRM and more. The most heavily used product in the company.
 
 - Modeled the attendance & leave domain and supported complex rule-based attendance reports
 - Built a pre-caching system for online exams, serving 200K exam takers on a 36-node cluster
 
-### Earlier Work `2015 – 2018`
+### Earlier Work
 
 Full-stack development for research projects (Angular + Java), product catalog systems,
 workflow configuration, SOA interfaces and high-concurrency caching with full and incremental sync.
