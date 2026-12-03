@@ -4,8 +4,8 @@
   Guangzhou, China
 </p>
 <p align="center">
-  <a href="mailto:steveGuRen@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-steveGuRen%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/>
+  <a href="mailto:stevedengzhi@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-stevedengzhi%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
 </p>
 
